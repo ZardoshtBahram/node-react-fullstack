@@ -1,0 +1,24 @@
+{
+  "name": "travel-advisories-server",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "author": "Bahram Zardosht",
+  "license": "ISC",
+  "engines": {
+    "node": "18.0.0"
+  },
+  "dependencies": {
+    "@fastify/static": "^6.6.0",
+    "dotenv": "^16.0.3",
+    "fastify": "^4.9.2",
+    "got": "^12.5.2",
+    "graphql": "^16.6.0",
+    "mercurius": "^11.3.0",
+    "mongodb": "^4.11.0"
+  },
+  "scripts": {
+    "start": "node app.js"
+  }
+}
