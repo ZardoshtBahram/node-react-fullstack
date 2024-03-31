@@ -1,0 +1,36 @@
+.bigred {
+  font-family:"Courier New";
+  font-style: italic;
+  font-size: xx-large;
+  color: red;
+  }
+  .light {
+    border: solid;
+    width: 4.25rem;
+    }
+    .lamp {
+    height: 3rem;
+    width: 3rem;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 50%;
+    }
+    .flex-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      align-items: center;
+      width: 100vw;
+      margin-left: 3vw;
+      margin-bottom: 50vh;
+      }
+  body { place-items: unset !important;
+}
+
+@media only screen and (max-width: 600px) {
+  .card {
+  margin-left: 2vw;
+  margin-top: 10vh !important;
+  width: 96vw;
+  }
+  }
